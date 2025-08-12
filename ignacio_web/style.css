@@ -1,0 +1,66 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+
+header {
+    height: 20vh;
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+nav{
+    height: 20vh;
+    width: 100%;
+    background-color:blanchedalmond;
+    color: black;
+    border: 1px solid black;
+    padding: 10px;
+    
+}
+
+article{
+    height: 80vh;
+    width: 50vw;
+    background-color:blanchedalmond;
+    color: black;
+    border: 1px solid black;
+    padding: 0px;
+    margin: 0;  
+}
+
+aside{
+    height: 10vh;
+    background-color:blanchedalmond;
+    color: black;
+    border: 1px solid black;
+    display: inline-block;
+}
+ 
+
+.main{
+    min-height: 50vh;
+    margin-bottom: 9vh;
+    width: 100vw;
+    
+}
+
+
+
+.section1{
+    height: 50vh;
+    width: 50%;
+    border: 1px solid black;
+}
+
+.section2{
+    height: 50vh;
+    width: 50%;
+    border: 1px solid black;
+
+}
+
